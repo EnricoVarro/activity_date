@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>activity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>WHAT WE GONNA DO???</h1>
+    
+    <div class="form-group">
+        <label for="date">Choose a Date</label>
+        <input type="date" id="date">
+    </div>
+
+    <div class="form-group">
+        <label for="time">Choose a Time</label>
+        <input type="time" id="time">
+    </div>
+
+    <label class="label-activity">Choose an Activity</label>
+    <div class="activity-container">
+        <div class="activity-card" onclick="selectActivity(this, 'Nongkrong')">
+            <img src="https://images.unsplash.com/photo-1674053117770-ec1a98aaef8d?q=80&w=1168&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nongkrong">
+            <p>Nongkrong</p>
+        </div>
+        <div class="activity-card" onclick="selectActivity(this, 'Nonton')">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=200" alt="Nonton">
+            <p>Nonton</p>
+        </div>
+        <div class="activity-card" id="card-others" onclick="selectActivity(this, 'Others')">
+            <div class="icon-placeholder">✨</div>
+            <p>Others</p>
+        </div>
+    </div>
+
+    <div class="form-group" id="custom-activity-container" style="display: none;">
+        <label for="custom-activity">What do u wanna do???</label>
+        <input type="text" id="custom-activity" placeholder="BILANG AJA MAU NGAPAIN SAMA MAU DIMANA">
+    </div>
+
+    <button class="btn-submit" onclick="sendWhatsApp()">Confirm</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

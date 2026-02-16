@@ -1,0 +1,141 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1c7d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #d81b60;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.label-activity {
+    text-align: left;
+    display: block;
+    font-weight: bold;
+    color: #555;
+    margin-top: 10px;
+}
+
+input[type="date"], input[type="time"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #d81b60;
+}
+
+.activity-container {
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+    margin: 15px 0 25px 0;
+}
+
+.activity-card {
+    border: 2px solid #eee;
+    border-radius: 15px;
+    padding: 10px;
+    width: 30%;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.activity-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 70px;
+    object-fit: cover;
+}
+
+.activity-card p {
+    font-size: 11px;
+    margin: 8px 0 0;
+    font-weight: bold;
+}
+
+.activity-card:hover, .activity-card.selected {
+    border-color: #d81b60;
+    background-color: #fff1f6;
+    transform: translateY(-3px);
+}
+
+.btn-submit {
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #ad1457;
+    box-shadow: 0 4px 12px rgba(216, 27, 96, 0.3);
+}
+
+.icon-placeholder {
+    font-size: 40px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fce4ec;
+    border-radius: 10px;
+}
+
+#custom-activity-container {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
